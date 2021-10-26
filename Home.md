@@ -213,7 +213,7 @@ sudo luarocks install luasocket
 ## Install Open-Source Code
 run the following command in the terminal (Ctrl+Alt+T) one at a time:
 ```
-gitclone https://github.com/iman1211/BarelangFC-Wiki.git
+gitclone https://github.com/BarelangFC/BarelangFC-Setup.git
 ```
 ```
 sudo apt-get install unzip
