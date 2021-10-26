@@ -22,6 +22,82 @@ jtop
 In page 5 CTRL:
 
 on the keyboard press s and then press a
+## Flashing Jetson TX2
+### hardware required
+1. [Jetson TX2 Developer Kit](https://developer.nvidia.com/embedded/jetson-tx2-developer-kit) 
+1. Router Wifi
+1. Monitor,Keyboard,Mouse,and Usb Hub
+1. Two Lan Cable 
+1. Micro Usb Cable
+1. laptop with os ubuntu 16.04 LTS 64 bit (Host Computer)
+
+### How To Flash The Device
+1. From laptop with os ubuntu 16.04 LTS 64 bit as Host Computer 
+Download [Jetpack 3.3](https://developer.nvidia.com/embedded/jetpack-3_3) to download and Install the development tools for Flashing jetson TX2
+1. create a directory for the installation from terminal
+   ```
+   mkdir ~/barelang2
+   ```
+1. Copy The Jetpack 3.3 file that has been downloaded and paste to 'barelang2' directory
+1. Running Jetpack 3.3 in terminal
+   ```
+   cd ~/barelang2/
+   ```
+   ```
+   chmod +x JetPack-L4T-3.3-linux-x64_b39.run
+   ```
+   ```
+   ./JetPack-L4T-3.3-linux-x64_b39.run
+   ```
+1. When the first screen of the jetpack appears, click the Next Button
+1. Then the Installation Configuration menu appears,dont change the default location for installation directory and download directory
+   on Privacy Notice choose 'Yes,enable usage collection'
+1. Then on Select Development Environment menu ,Choose 'Jetson TX2' and Click The Next Button
+1. Then the process of extracting resources appears, wait until it's finished
+1. Then jetpack 3.3 component manager will appear, click the next button
+1. Then the Term and Conditions Menu will appear,Choose Accept All
+1. After that, it will download the development tools,wait until it's finished
+1. When finished downloading, a message box 'Important Note' will appear, click the ok button
+1. After that, it will install the development tools,wait until it's finished
+1. after Host Installation is complete ,Click The Next Button
+1. On Network Layout,Choose 'Device accesses Internet via router/switch,then click Next
+1. On Network Interface Selection ,click Next
+1. On Post Installation Jetson Tx2/Tx2i menu,click Next,then follow the step of configuring the Jetson TX2 and step of TX2 Force Recovery Mode
+1. Configuring the Jetson TX2
+    
+   1) Connect your Jetson TX2 to the Host Computer using Micro Usb
+    
+   2) Connect a USB Hub to Jetson, then connect Monitor, Keyboard and Mouse to USB Hub.
+   
+   3) Take the AC adapter included in the developer kit and connect your TX2 to an outlet.
+
+   4) Take the Lan Cable ,Connect From Router To Host Computer and Jetson TX2
+
+   5) Put the TX2 into Force Recovery Mode, steps listed below
+
+1. TX2 Force Recovery Mode
+   
+   1) Press the Power button (S4)
+    
+   2) Press the Volume Down button (S2)
+   
+   3) Press and hold down the Recovery button (S3) and then Press and hold down the Reset button (S1),wait for 2 seconds
+
+   4) Release the Reset button (S1),Wait for 2 Seconds
+
+   5) Release the Recovery Button (S3)
+
+1. Open The Post Installation Menu,then press The Enter Key
+1. Wait until the flashing process is complete,then click the Finish button
+
+### Update Firmware For Support The Auvidea carrier J120 Board
+1. follow the step of configuring the Jetson TX2 and Put the TX2 into Force Recovery Mode
+1. Download [Auvidea Firmware](https://auvidea.eu/firmware/) that supports with Jetpack 3.3 and J120 (Choose Release at May 2018)
+1. Extract the downloaded file
+
+
+
+
 ### Install Terminator
 split horizontally, split vertically, etc, on terminal as one in a single window.
 ```
