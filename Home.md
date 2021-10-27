@@ -119,7 +119,7 @@ Download [Jetpack 3.3](https://developer.nvidia.com/embedded/jetpack-3_3) to dow
     sudo nvpmodel -m 0
     ```
 
-## After Done Flashing
+## After Done Flashing Both Xavier and TX2
 ### Install Terminator
 split horizontally, split vertically, etc, on terminal as one in a single window.
 ```
