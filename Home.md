@@ -241,8 +241,8 @@ Section "Module"
        EndSubSection
     EndSection
 ```
-# Getting the Code Release up and Running
-## Installing Dependencies
+## Getting the Code Release up and Running
+### Installing Dependencies
 After you install JetPack on Jetson Xavier NX and TX2, you need to install the dependencies: the software/libraries required to compile/run the RoboCup code.
 ***
 run the following command in the terminal (Ctrl+Alt+T) one at a time:
@@ -252,7 +252,7 @@ sudo apt-get install libncurses5-dev screen
 ```
 sudo apt-get install build-essential wget subversion cmake swig libreadline6-dev g++ lua5.1
 ```
-## Download and install Boost library
+### Download and install Boost library
 ```
 mkdir Libraries_BarelangFC
 ```
@@ -277,7 +277,7 @@ sudo ln -s /usr/local/boost_1_47_0/boost boost
 ```
 cd -
 ```
-## Downloading and Installing Lua Header Files/Dependencies
+### Downloading and Installing Lua Header Files/Dependencies
 ```
 wget http://www.lua.org/ftp/lua-5.1.4.tar.gz
 ```
@@ -308,7 +308,7 @@ sudo apt install luarocks
 ```
 sudo luarocks install luasocket
 ```
-## Install Open-Source Code
+### Install Open-Source Code
 run the following command in the terminal (Ctrl+Alt+T) one at a time:
 ```
 gitclone https://github.com/BarelangFC/BarelangFC-Setup.git
@@ -334,7 +334,7 @@ make setup_op
 ```
 sudo rm /lib/udev/rules.d/95-upower-wup.rules
 ```
-## Persistance USB
+### Persistance USB
 Note : In this section all robot sub controller must connected
 run the following command in the terminal (Ctrl+Alt+T) one at a time:
 
