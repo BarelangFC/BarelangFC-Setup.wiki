@@ -1,7 +1,7 @@
 # Computer Setup 
 1. For Jetson Xavier NX
 2. For Jetson TX2
-## For Jetson Xavier NX
+## Flashing Jetson Xavier NX
 ### Getting Started With Jetson Xavier NX Developer Kit
 HOW TO INSTALL: Go to the Nvidia website, [Getting Started With Jetson Xavier NX](https://developer.nvidia.com/embedded/learn/get-started-jetson-xavier-nx-devkit), Read through the instructions. The website explains everything better than I do, so read carefully and follow the instructions.
 ### Jetson Xavier NX - Run from SSD
@@ -119,7 +119,7 @@ Download [Jetpack 3.3](https://developer.nvidia.com/embedded/jetpack-3_3) to dow
     sudo nvpmodel -m 0
     ```
 
-
+## After Done Flashing
 ### Install Terminator
 split horizontally, split vertically, etc, on terminal as one in a single window.
 ```
