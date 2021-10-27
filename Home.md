@@ -65,27 +65,27 @@ Download [Jetpack 3.3](https://developer.nvidia.com/embedded/jetpack-3_3) to dow
 1. On Post Installation Jetson Tx2/Tx2i menu,click Next,then follow the step of configuring the Jetson TX2 and step of TX2 Force Recovery Mode
 1. Configuring the Jetson TX2
     
-   1) Connect your Jetson TX2 to the Host Computer using Micro Usb
+   *  Connect your Jetson TX2 to the Host Computer using Micro Usb
     
-   2) Connect a USB Hub to Jetson, then connect Monitor, Keyboard and Mouse to USB Hub.
+   *  connect Monitor and a USB Hub to Jetson, then connect Keyboard and Mouse to USB Hub.
    
-   3) Take the AC adapter included in the developer kit and connect your TX2 to an outlet.
+   *  Take the AC adapter included in the developer kit and connect your TX2 to an outlet.
 
-   4) Take the Lan Cable ,Connect From Router To Host Computer and Jetson TX2
+   *  Take the Lan Cable ,Connect From Router To Host Computer and Jetson TX2
 
-   5) Put the TX2 into Force Recovery Mode, steps listed below
+   *  Put the TX2 into Force Recovery Mode, steps listed below
 
 1. TX2 Force Recovery Mode
    
-   1) Press the Power button (S4)
+   *  Press the Power button (S4)
     
-   2) Press the Volume Down button (S2)
+   *  Press the Volume Down button (S2)
    
-   3) Press and hold down the Recovery button (S3) and then Press and hold down the Reset button (S1),wait for 2 seconds
+   *  Press and hold down the Recovery button (S3) and then Press and hold down the Reset button (S1),wait for 2 seconds
 
-   4) Release the Reset button (S1),Wait for 2 Seconds
+   *  Release the Reset button (S1),Wait for 2 Seconds
 
-   5) Release the Recovery Button (S3)
+   *  Release the Recovery Button (S3)
 
 1. Open The Post Installation Menu,then press The Enter Key
 1. Wait until the flashing process is complete,then click the Finish button
@@ -94,8 +94,30 @@ Download [Jetpack 3.3](https://developer.nvidia.com/embedded/jetpack-3_3) to dow
 1. follow the step of configuring the Jetson TX2 and Put the TX2 into Force Recovery Mode
 1. Download [Auvidea Firmware](https://auvidea.eu/firmware/) that supports with Jetpack 3.3 and J120 (Choose Release at May 2018)
 1. Extract the downloaded file
-
-
+1. Go to auvidea-kernel-J90-J120-v1.6 -> auvidea-kernel-J90-J120-v1.6 -> auvidea_TX2_Jetpack -> dtb ,copy all files
+1. Go to barelang2 -> 64_TX2 -> Linux_for_Tegra -> kernel -> dtb ,then paste 
+1. open Terminal,run this code:
+   ```
+   cd ../..
+   ```
+   ```
+   sudo ./flash.sh -r -k kernel-dtb jetson-tx2 mmcblk0p1
+   ```
+   wait until finish
+1. follow the step of configuring the Jetson TX with Auvidea carrier J120 board
+1. Configuring the Jetson TX2 with Auvidea carrier J120 board
+   * Connect Jetson Tx2 Module to J120 board 
+   * Connect the mini fan to j120 board port
+   * Connect a battery to power port,and connect
+   * Connect Monitor and a USB Hub to J120 Board, then connect Keyboard and Mouse to USB Hub
+1. Then it will login to Ubuntu Os,open terminal,run this code to turn on the mini fan 
+    ```
+    sudo ./jetson_clock.sh
+    ```
+      To display 6 cpu on System Monitor,run this code
+    ```
+    sudo nvpmodel -m 0
+    ```
 
 
 ### Install Terminator
