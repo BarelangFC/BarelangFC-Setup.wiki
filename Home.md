@@ -335,7 +335,7 @@ make setup_op
 sudo rm /lib/udev/rules.d/95-upower-wup.rules
 ```
 ### Persistance USB
-Note : In this section all robot sub controller should be active and connected
+Note : In this section all robot sub controller should be active and must be connected to pc 
 
 run the following command in the terminal (Ctrl+Alt+T) one at a time:
 
