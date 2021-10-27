@@ -91,12 +91,12 @@ Download [Jetpack 3.3](https://developer.nvidia.com/embedded/jetpack-3_3) to dow
 1. Wait until the flashing process is complete,then click the Finish button
 
 ### Update Firmware For Support The Auvidea carrier J120 Board
-1. follow the step of configuring the Jetson TX2 and Put the TX2 into Force Recovery Mode
+1. Follow the step of configuring the Jetson TX2 and Put the TX2 into Force Recovery Mode
 1. Download [Auvidea Firmware](https://auvidea.eu/firmware/) that supports with Jetpack 3.3 and J120 (Choose Release at May 2018)
 1. Extract the downloaded file
 1. Go to auvidea-kernel-J90-J120-v1.6 -> auvidea-kernel-J90-J120-v1.6 -> auvidea_TX2_Jetpack -> dtb ,copy all files
 1. Go to barelang2 -> 64_TX2 -> Linux_for_Tegra -> kernel -> dtb ,then paste 
-1. open Terminal,run this code:
+1. Open Terminal,run this code:
    ```
    cd ../..
    ```
@@ -104,7 +104,7 @@ Download [Jetpack 3.3](https://developer.nvidia.com/embedded/jetpack-3_3) to dow
    sudo ./flash.sh -r -k kernel-dtb jetson-tx2 mmcblk0p1
    ```
    wait until finish
-1. follow the step of configuring the Jetson TX with Auvidea carrier J120 board
+1. Follow the step of configuring the Jetson TX with Auvidea carrier J120 board
 1. Configuring the Jetson TX2 with Auvidea carrier J120 board
    * Connect Jetson Tx2 Module to J120 board 
    * Connect the mini fan to j120 board port
