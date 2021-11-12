@@ -5,7 +5,7 @@
 ### Getting Started With Jetson Xavier NX Developer Kit
 HOW TO INSTALL: Go to the Nvidia website, [Getting Started With Jetson Xavier NX](https://developer.nvidia.com/embedded/learn/get-started-jetson-xavier-nx-devkit), Read through the instructions. The website explains everything better than I do, so read carefully and follow the instructions.
 ### Jetson Xavier NX - Run from SSD
-Go to this [link](https://www.jetsonhacks.com/2020/05/29/jetson-xavier-nx-run-from-ssd/)
+Go to this [link](https://www.seeedstudio.com/blog/2020/06/22/boot-jetson-xavier-from-m-2-ssd/)
 ### Enabling Powerful Fan Setting
 ```
 sudo apt install -y Python-pip Python3-pip
