@@ -6,6 +6,9 @@
 HOW TO INSTALL: Go to the Nvidia website, [Getting Started With Jetson Xavier NX](https://developer.nvidia.com/embedded/learn/get-started-jetson-xavier-nx-devkit), Read through the instructions. The website explains everything better than I do, so read carefully and follow the instructions.
 ### Jetson Xavier NX - Run from SSD
 Go to this [link](https://www.seeedstudio.com/blog/2020/06/22/boot-jetson-xavier-from-m-2-ssd/)
+### Update : Native Boot for Xavier NX (No SD Card)
+from : [Native Boot For Jetson Xavier](https://www.jetsonhacks.com/2021/08/25/native-boot-for-jetson-xaviers/)
+
 ### Enabling Powerful Fan Setting
 
 ```bash
