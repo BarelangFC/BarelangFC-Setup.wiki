@@ -283,6 +283,8 @@ add following:
 ```
 SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="AH03PJVL", SYMLINK+="CM730"
 SUBSYSTEM=="tty", ATTRS{serial}=="0000:00:14.0", SYMLINK+="strategyUSB"
+```
+```
 sudo usermod -a -G dialout $USER
 ```
 reboot
