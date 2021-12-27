@@ -277,12 +277,15 @@ Identify sub-controller serial for each ttyUSB0 and ttyUSB1,
 udevadm info -a -n /dev/ttyUSB0 | grep '{serial}' | head -n1
 udevadm info -a -n /dev/ttyUSB1 | grep '{serial}' | head -n1
 cd /etc/udev/rules.d
-sudo su
-touch BarelangFC.rules
-echo ACTION==\"add\", SUBSYSTEM==\"usb-serial\", DRIVER==\"ftdi_sio\", ATTR{latency_timer}=\"1\" > BarelangFC.rules
-echo SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="AH03PJVL", SYMLINK+="CM730" > BarelangFC.rules
-echo SUBSYSTEM=="tty", ATTRS{serial}=="0000:00:14.0", SYMLINK+="strategyUSB" > BarelangFC.rules
-sudo usermod -a -G dialout $USER
+sudo nano BarelangFC.rules
+add following : 
+```
+echo ACTION==\"add\", SUBSYSTEM==\"usb-serial\", DRIVER==\"ftdi_sio\", ATTR{latency_timer}=\"1\"
+echo SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="AH03PJVL", SYMLINK+="CM730"
+echo SUBSYSTEM=="tty", ATTRS{serial}=="0000:00:14.0", SYMLINK+="strategyUSB"
+```
+```
 sudo udevadm control --reload-rules
 sudo udevadm trigger --action=add
+sudo usermod -a -G dialout $USER
 ```
