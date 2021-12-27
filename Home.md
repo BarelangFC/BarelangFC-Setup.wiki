@@ -281,14 +281,20 @@ sudo nano BarelangFC.rules
 ```
 add following : 
 ```
-ACTION==\"add\", SUBSYSTEM==\"usb-serial\", DRIVER==\"ftdi_sio\", ATTR{latency_timer}=\"1\"
 SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="AH03PJVL", SYMLINK+="CM730" // all value is unique
 SUBSYSTEM=="tty", ATTRS{serial}=="0000:00:14.0", SYMLINK+="strategyUSB" // all value is unique
 ```
 run the following command in the terminal (Ctrl+Alt+T) one at a time:
 ```
-sudo udevadm control --reload-rules
-sudo udevadm trigger --action=add
 sudo usermod -a -G dialout $USER
 reboot
+```
+set permanent latency timer (ubuntu 18 and above)
+```
+sudo su
+cd /etc/udev/rules.d
+touch BFCLatency.rules
+echo ACTION==\"add\", SUBSYSTEM==\"usb-serial\", DRIVER==\"ftdi_sio\", ATTR{latency_timer}=\"1\" > BFCLatency.rules
+sudo udevadm control --reload-rules
+sudo udevadm trigger --action=add
 ```
